@@ -13,4 +13,3 @@
 ## ⚙️ Используемые технологии
 - **Языки:** Python  
 - **Библиотеки:** NumPy, pandas, Matplotlib, scikit-learn, random  
-- **Инструменты:** Jupyter / Visual Studio Code  
