@@ -1,2 +1,16 @@
-# kmeans_iris_pet_project
-kmeans_iris_pet_project
+# K-Means Clustering на данных Iris
+
+**Автор:** Александр Пионт  
+
+---
+
+##  Цель проекта
+Реализовать алгоритм **K-Means** с нуля для решения задачи кластеризации и оценить его эффективность на классическом датасете *Iris*.
+
+---
+
+
+## ⚙️ Используемые технологии
+- **Языки:** Python  
+- **Библиотеки:** NumPy, pandas, Matplotlib, scikit-learn, random  
+- **Инструменты:** Jupyter / Visual Studio Code  
